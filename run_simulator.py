@@ -1,4 +1,4 @@
-# run_simulator.py
+# demo_continuum.py
 # ============================================================================
 # Continuum Engine - Local FinOps Simulator (Demo Trial)
 # ============================================================================
@@ -10,15 +10,15 @@ import time
 import threading
 
 def main():
-    # ユーザーが入力した質問を取得（なければデフォルト）
+    # Parse user query from CLI arguments (fallback to default prompt)
     args = sys.argv[1:]
-    demo_message = " ".join(args) if args else "Summarize the GCP Zero-Trust architecture in 3 bullet points."
+    demo_message = " ".join(args) if args else "Summarize the Zero-Trust architecture in 3 bullet points."
 
     print("\n🚀 Welcome to the Continuum Engine Local Simulator")
     print("-" * 60)
     print(f'Processing request: "{demo_message}"\n')
 
-    sys.stdout.write("⏳ ASI-OPEX Engine: Executing inference & cost purge...")
+    sys.stdout.write("⏳ Continuum Engine: Executing inference & cost purge...")
     sys.stdout.flush()
 
     spinner = ["⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏"]
@@ -27,7 +27,7 @@ def main():
     def spin():
         i = 0
         while not stop_spinner:
-            sys.stdout.write(f"\r⏳ ASI-OPEX Engine: Executing inference & cost purge... {spinner[i]} ")
+            sys.stdout.write(f"\r⏳ Continuum Engine: Executing inference & cost purge... {spinner[i]} ")
             sys.stdout.flush()
             i = (i + 1) % len(spinner)
             time.sleep(0.1)
@@ -35,7 +35,7 @@ def main():
     spinner_thread = threading.Thread(target=spin)
     spinner_thread.start()
 
-    # 推論の重さを演出する疑似遅延 (2.5秒)
+    # Simulated inference latency (2.5s)
     time.sleep(2.5)
     
     stop_spinner = True
@@ -45,18 +45,17 @@ def main():
     sys.stdout.flush()
 
     # ========================================================================
-    # 疑似的な推論結果とFinOpsテレメトリの描画
+    # Render simulated inference output and FinOps telemetry
     # ========================================================================
     print("\n==================================================")
     print("🤖 [AI RESPONSE - SIMULATED]")
     print("==================================================")
     print(f'(This is a simulated offline response for your query: "{demo_message}")\n')
-    print("Zero-Trust architectures dictate that no implicit trust is granted based solely on network location. The Continuum Engine enforces this at Gate 0.\n\n(※ The production engine dynamically fetches live architectural facts via Vertex AI Grounding.)")
-    
+    print("Zero-Trust architectures dictate that no implicit trust is granted based solely on network location. The Continuum Engine enforces this at Gate 0.\n\n(* The production engine dynamically fetches live architectural facts via Edge-Isolated Primary-Source Grounding.)")
     print("-" * 50)
     print("🔗 [VERIFIED PRIMARY SOURCES]")
-    print("  1. Google Cloud: BeyondCorp Enterprise Overview\n     (URI masked in Demo Mode)")
-    
+    print("  1. Official Cloud Architecture Documentation: Zero-Trust Enterprise Overview\n     (URI masked in Demo Mode)")
+
     print("-" * 50)
     print("📝 [STATE STORAGE] History successfully synced to your private document. (Simulated)")
     
@@ -72,7 +71,7 @@ def main():
     print("==================================================\n")
     
     # ========================================================================
-    # 💸 URLを書かずにローカルのHTMLへ誘導する安全なCTA
+    # Local onboarding and activation instructions
     # ========================================================================
     print("💡 [END OF DEMO]")
     print("To unlock live grounding and protect your real infrastructure,")
