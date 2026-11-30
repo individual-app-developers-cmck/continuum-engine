@@ -6,19 +6,32 @@
  * Purpose: Middleware for safely and easily invoking the ASI-OPEX Engine's dedicated API.
  * Developers can validate in the terminal (.ask) and integrate into their own systems (.query).
  */
+const DriveMcpClient = require("./mcp-drive");
+
 class ContinuumClient {
   /**
    * @param {string} endpointUrl - Dedicated API endpoint URL issued post-purchase
    * @param {string} authHeaderName - Dedicated header name specified post-purchase (Zero-Trust)
    * @param {string} continuumToken - Dedicated access credential purchased for $60 (Continuum Token)
-   * @param {string} docId - (Optional) Google Docs ID for external cooling (sync) of conversation history
+   * @param {string|Object|null} storageOption - (Optional)
+   *   - null: Pure Stateless Mode (zero retention anywhere)
+   *   - Object: Client-Side Google Drive MCP Config ({ clientId, clientSecret, fileId, fileName })
+   *   - string: Legacy Google Docs ID for external cooling (sync)
    */
-  constructor(endpointUrl, authHeaderName, continuumToken, docId = null) {
+  constructor(endpointUrl, authHeaderName, continuumToken, storageOption = null) {
     this.endpointUrl = endpointUrl;
     this.authHeaderName = authHeaderName;
     this.continuumToken = continuumToken;
-    this.docId = docId;
     this.sessionId = `session_${Date.now()}`;
+
+    if (storageOption && typeof storageOption === "object") {
+      // Enforce pure Stateless execution on Continuum backend; sync strictly client-side via MCP
+      this.docId = null;
+      this.mcpDrive = new DriveMcpClient(storageOption);
+    } else {
+      this.docId = storageOption;
+      this.mcpDrive = null;
+    }
   }
 
   /**
@@ -73,6 +86,19 @@ class ContinuumClient {
         return;
       }
 
+      if (this.mcpDrive) {
+        try {
+          process.stdout.write("🔐 Syncing history directly to your Google Drive via MCP...\n");
+          data.mcp_sync = await this.mcpDrive.syncInferenceLog({
+            sessionId: this.sessionId,
+            prompt: message,
+            data,
+          });
+        } catch (mcpErr) {
+          console.error(`⚠️ Client-Side MCP Sync Warning: ${mcpErr.message}`);
+        }
+      }
+
       this._renderResponse(data);
     } catch (error) {
       clearInterval(interval);
@@ -111,6 +137,14 @@ class ContinuumClient {
       );
     }
 
+    if (this.mcpDrive) {
+      data.mcp_sync = await this.mcpDrive.syncInferenceLog({
+        sessionId: this.sessionId,
+        prompt: message,
+        data,
+      });
+    }
+
     return data;
   }
 
@@ -124,6 +158,7 @@ class ContinuumClient {
       remaining_requests,
       finops_report,
       doc_id,
+      mcp_sync,
     } = data;
 
     console.log("\n==================================================");
@@ -140,7 +175,15 @@ class ContinuumClient {
       console.log("--------------------------------------------------");
     }
 
-    if (doc_id) {
+    if (mcp_sync && mcp_sync.synced) {
+      console.log(
+        `🛡️ [ZERO-TRUST MCP SYNC] Saved directly to your Google Drive (${mcp_sync.mode}: ${mcp_sync.fileId})`
+      );
+      if (mcp_sync.viewUrl) {
+        console.log(`   👉 ${mcp_sync.viewUrl}`);
+      }
+      console.log("--------------------------------------------------");
+    } else if (doc_id) {
       console.log(
         `📝 [STATE STORAGE] History successfully synced to your private document.`
       );
