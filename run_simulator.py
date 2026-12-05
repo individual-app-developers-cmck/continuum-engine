@@ -76,7 +76,6 @@ def main():
     print("💡 [END OF DEMO]")
     print("To unlock live grounding and protect your real infrastructure,")
     print("you must provision your private API key and endpoint.")
-    print("👉 Please open 'setup.html' in your web browser to activate your production environment.\n")
-
+    print("👉 Please open 'activate.html' in your web browser to activate your production environment.\n")
 if __name__ == "__main__":
     main()
