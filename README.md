@@ -16,9 +16,9 @@ Most senior engineers stopped opening browsers for search—only to end up trapp
 
 ## 1. Live FinOps Telemetry & Zero-Trust MCP Verification
 
-### 🎥 Live Production Telemetry (Edge Purge in Action)
+### 🎥 Live Production Telemetry (Real-Time Grounding & FinOps Breakdown)
 
-https://github.com/user-attachments/assets/551ab40e-1da2-49c9-9ac0-b2095859d98c
+https://github.com/user-attachments/assets/b7e9aa6e-1ba1-4ed7-b4eb-2e3cd4da7358
 
 Engineers trust live terminal logs, not marketing copy. When you route queries through Continuum Engine, the client kernel dismantles the black box of real-time search grounding.
 
