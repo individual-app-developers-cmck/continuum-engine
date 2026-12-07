@@ -1,10 +1,10 @@
 # Continuum Engine
 
-[![npm version](https://img.shields.io/npm/v/continuum-engine-client?label=npm&color=CB3837)](https://www.npmjs.com/package/continuum-engine-client)
-[![PyPI version](https://img.shields.io/pypi/v/continuum-engine-client?label=pypi&color=3775A9)](https://pypi.org/project/continuum-engine-client/)
-[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-v1.0.3-007ACC)](https://marketplace.visualstudio.com/items?itemName=individual-app-developers-cmck.continuum-engine)
-[![Open VSX](https://img.shields.io/open-vsx/v/individual-app-developers-cmck/continuum-engine?label=Open%20VSX&color=A60EE5)](https://open-vsx.org/extension/individual-app-developers-cmck/continuum-engine)
-[![Client License: MIT](https://img.shields.io/badge/Client_License-MIT-238636)](./LICENSE)
+[![npm version](https://badgen.net/badge/npm/v1.0.6/CB3837)](https://www.npmjs.com/package/continuum-engine-client)
+[![PyPI version](https://badgen.net/badge/pypi/v1.0.6/3775A9)](https://pypi.org/project/continuum-engine-client/)
+[![VS Code Marketplace](https://badgen.net/badge/VS%20Code/v1.0.3/007ACC)](https://marketplace.visualstudio.com/items?itemName=individual-app-developers-cmck.continuum-engine)
+[![Open VSX](https://badgen.net/badge/Open%20VSX/v1.0.3/A60EE5)](https://open-vsx.org/extension/individual-app-developers-cmck/continuum-engine)
+[![Client License: MIT](https://badgen.net/badge/Client%20License/MIT/238636)](./LICENSE)
 
 **70% of shipping production code isn't typing—it's researching and verifying live specs. Continuum Engine puts a grounded, real-time AI search & FinOps kernel directly inside your IDE and terminal.**
 
