@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/continuum-engine-client?label=npm&color=CB3837)](https://www.npmjs.com/package/continuum-engine-client)
 [![PyPI version](https://img.shields.io/pypi/v/continuum-engine-client?label=pypi&color=3775A9)](https://pypi.org/project/continuum-engine-client/)
-[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/individual-app-developers-cmck.continuum-engine?label=VS%20Code&color=007ACC)](https://marketplace.visualstudio.com/items?itemName=individual-app-developers-cmck.continuum-engine)
+[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-v1.0.3-007ACC)](https://marketplace.visualstudio.com/items?itemName=individual-app-developers-cmck.continuum-engine)
 [![Open VSX](https://img.shields.io/open-vsx/v/individual-app-developers-cmck/continuum-engine?label=Open%20VSX&color=A60EE5)](https://open-vsx.org/extension/individual-app-developers-cmck/continuum-engine)
 [![Client License: MIT](https://img.shields.io/badge/Client_License-MIT-238636)](./LICENSE)
 
