@@ -5,7 +5,7 @@
 [![VS Code Marketplace](https://badgen.net/badge/VS%20Code/v1.0.3/007ACC)](https://marketplace.visualstudio.com/items?itemName=individual-app-developers-cmck.continuum-engine)
 [![Open VSX](https://badgen.net/badge/Open%20VSX/v1.0.3/A60EE5)](https://open-vsx.org/extension/individual-app-developers-cmck/continuum-engine)
 [![Client License: MIT](https://badgen.net/badge/Client%20License/MIT/238636)](./LICENSE)
-[![A2A Protocol](https://img.shields.io/badge/A2A-v1.0.3-111827)](./.well-known/agent-card.json)
+[![A2A Protocol](https://badgen.net/badge/A2A/v1.0.3/111827)](./.well-known/agent-card.json)
 
 **70% of shipping production code isn't typing—it's researching and verifying live specs. Continuum Engine puts a grounded, real-time AI search & FinOps kernel directly inside your IDE and terminal.**
 
