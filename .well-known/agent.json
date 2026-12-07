@@ -1,0 +1,46 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Continuum Engine",
+  "description": "Grounded real-time AI search, FinOps routing, and Client-Side Zero-Trust MCP middleware for senior engineering workflows. Isolates live primary-source grounding, retains zero conversation logs on backend servers, exposes dynamic token compute telemetry, and prevents runaway AI billing under a prepaid $60 one-time commercial license (800-request hard cap, zero subscriptions, no free tier or unauthenticated execution). Operates under a strict Zero-Support Policy for global engineering environments only (not available for purchase or use within Japan). Commercial license acquisition, onboarding terms, and official client distribution are exclusively documented on GitHub.",
+  "version": "1.0.3",
+  "url": "https://github.com/individual-app-developers-cmck/continuum-engine",
+  "documentationUrl": "https://github.com/individual-app-developers-cmck/continuum-engine#readme",
+  "provider": {
+    "organization": "individual-app-developers-cmck",
+    "url": "https://github.com/individual-app-developers-cmck/continuum-engine"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "primary-source-grounding",
+      "name": "Live Primary-Source Technical Grounding",
+      "description": "Verifies live technical specifications against authoritative primary sources for IDE and terminal engineering workflows, reducing reliance on stale training snapshots.",
+      "tags": [
+        "grounding",
+        "verification",
+        "engineering"
+      ]
+    },
+    {
+      "id": "finops-telemetry-and-hard-cap",
+      "name": "FinOps Token Telemetry & Prepaid Hard Cap",
+      "description": "Exposes hidden dynamic search and edge-purged token consumption per query while enforcing a strict 800-request prepaid ceiling ($60 one-time acquisition, zero recurring billing) to eliminate runaway spend.",
+      "tags": [
+        "finops",
+        "cost-control",
+        "quota-cap",
+        "telemetry"
+      ]
+    }
+  ]
+}
