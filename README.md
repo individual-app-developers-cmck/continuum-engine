@@ -11,7 +11,7 @@
 
 Most senior engineers stopped opening browsers for search—only to end up trapped inside sealed IDE context windows where coding agents guess from frozen memories, while unmanaged dynamic search silently burns unpredictable tokens behind the scenes.
 
-**Continuum Engine** pairs an open-source client routing kernel (zero-dependency Node.js & lightweight Python SDK) with a hardened edge grounding gateway built strictly for experienced developers working in VS Code, Cursor, Antigravity, and terminal-driven workflows. It isolates primary-source grounding at the edge, exposes the exact dynamic compute hidden behind every response, caps your personal R&D spend at a hard prepaid ceiling, and optionally syncs verified research trails directly to your own private storage via **Client-Side Zero-Trust MCP**—without ever exposing your OAuth tokens or conversation logs to Continuum servers.
+**Continuum Engine** pairs an open-source client routing kernel (zero-dependency Node.js & lightweight Python SDK) with a hardened edge grounding gateway built strictly for experienced developers working in VS Code, Cursor, Open VSX-compatible IDEs, and terminal-driven workflows.
 
 > **Intended Scope — Personal Workbench Cartridge (Not Backend Plumbing for Apps You Sell):** Do **not** embed Continuum Engine into the backend of commercial apps or SaaS products you sell to third-party end users—call Big Tech's official pay-as-you-go APIs directly for customer traffic. This is **your personal developer workbench tool**: a drop-in, fixed-cost FinOps cartridge you plug into your own IDE, terminal, and local frameworks to verify live primary specs and physically control your own development costs.
 
