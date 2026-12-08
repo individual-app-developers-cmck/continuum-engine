@@ -11,7 +11,9 @@
 
 Most senior engineers stopped opening browsers for search—only to end up trapped inside sealed IDE context windows where coding agents guess from frozen memories, while unmanaged dynamic search silently burns unpredictable tokens behind the scenes.
 
-**Continuum Engine** pairs an open-source client routing kernel (zero-dependency Node.js & lightweight Python SDK) with a hardened edge grounding gateway built strictly for experienced developers working in VS Code, Cursor, Antigravity, and terminal-driven workflows. It isolates primary-source grounding at the edge, exposes the exact dynamic compute hidden behind every response, caps infrastructure spend at a hard prepaid ceiling, and optionally syncs verified research trails directly to your own private storage via **Client-Side Zero-Trust MCP**—without ever exposing your OAuth tokens or conversation logs to Continuum servers.
+**Continuum Engine** pairs an open-source client routing kernel (zero-dependency Node.js & lightweight Python SDK) with a hardened edge grounding gateway built strictly for experienced developers working in VS Code, Cursor, Antigravity, and terminal-driven workflows. It isolates primary-source grounding at the edge, exposes the exact dynamic compute hidden behind every response, caps your personal R&D spend at a hard prepaid ceiling, and optionally syncs verified research trails directly to your own private storage via **Client-Side Zero-Trust MCP**—without ever exposing your OAuth tokens or conversation logs to Continuum servers.
+
+> **Intended Scope — Personal Workbench Cartridge (Not Backend Plumbing for Apps You Sell):** Do **not** embed Continuum Engine into the backend of commercial apps or SaaS products you sell to third-party end users—call Big Tech's official pay-as-you-go APIs directly for customer traffic. This is **your personal developer workbench tool**: a drop-in, fixed-cost FinOps cartridge you plug into your own IDE, terminal, and local frameworks to verify live primary specs and physically control your own development costs.
 
 ![Continuum Engine Architecture](https://raw.githubusercontent.com/individual-app-developers-cmck/continuum-engine/main/architecture.jpg)
 
@@ -36,7 +38,7 @@ It explicitly exposes the compute breakdown behind every verified response, conf
      https://[Authorized-Enterprise-Domain]/...
 --------------------------------------------------
 🛡️ [ZERO-TRUST MCP SYNC] Saved directly to your Google Drive (updated: <YOUR_PRIVATE_FILE_ID>)
-   👉 https://drive.google.com/file/d/<YOUR_PRIVATE_FILE_ID>/view?usp=drivesdk
+   👉 [https://drive.google.com/file/d/](https://drive.google.com/file/d/)<YOUR_PRIVATE_FILE_ID>/view?usp=drivesdk
 --------------------------------------------------
 🔍 [FINOPS TELEMETRY BREAKDOWN]
   ├─ T_input (Optimized Prompt)     : 210 tokens
@@ -53,8 +55,8 @@ It explicitly exposes the compute breakdown behind every verified response, conf
 
 ## 2. Acquire & Integrate (From Checkout to Workflow in 3 Minutes)
 
-- **$60 One-Time Prepaid Pack**: Includes a mathematically enforced **800-request hard cap** (Gemini & Vertex AI Search Grounding compute included)—predictable fixed-cost tooling built to expense once and deploy immediately.
-- **No Subscriptions, No Runaway Billing**: Physically isolates your workflow from unbounded cloud meter exposure. Zero card retention, zero free tier, zero unauthenticated execution.
+- **$60 One-Time Prepaid Cartridge**: A self-contained, drop-in workbench component with a mathematically enforced **800-request hard cap** (Gemini & Vertex AI Search Grounding compute included)—predictable fixed-cost tooling built to control your personal development spend with zero billing surprises.
+- **No Subscriptions, No Runaway Billing**: Physically isolates your local workflow and personal agent loops from unbounded cloud meter exposure. Zero card retention, zero free tier, zero unauthenticated execution.
 - **Cross-Platform Parity**: Native client kernels for **Node.js (npm — 0 external dependencies)**, **Python (PyPI — `requests` only)**, and IDE extensions for **VS Code** & **Cursor / Open VSX**, with shared `127.0.0.1` MCP token cache interoperability.
 
 _Protected by Stripe Checkout & Zero-Trust Origin Verification_
@@ -95,7 +97,7 @@ Provisioning and integration take three steps:
      }
    );
 
-   // Terminal validation (.ask) or programmatic workflow integration (.query)
+   // Terminal validation (.ask) or personal framework / local agent tool (.query)
    const result = await client.query("Summarize the latest Zero-Trust architecture.");
    ```
 
@@ -117,7 +119,7 @@ Provisioning and integration take three steps:
        },
    )
 
-   # Terminal validation (.ask) or programmatic workflow integration (.query)
+   # Terminal validation (.ask) or personal framework / local agent tool (.query)
    result = client.query("Summarize the latest Zero-Trust architecture.")
    ```
 
@@ -138,7 +140,7 @@ Choose the local or BYOD memory mode that fits your security posture:
 ### B. Automated Perimeter Defenses (Gate 0 & 0.5)
 
 - **Zero-Tolerance Exploit Defense:** Gate 0 intercepts malformed payloads, oversized requests (`> 32 KB`), prompt injections, and protocol probing before they consume downstream DB or LLM compute.
-- **Explicit `User-Agent` Enforcement:** Official SDKs set compliant headers automatically. If integrating directly via a custom HTTP client or BFF, include an explicit application `User-Agent` header (empty headers or raw scraper defaults such as `python-requests` are rejected with `403` at Gate 0).
+- **Explicit `User-Agent` Enforcement:** Official SDKs set compliant headers automatically. If calling directly from your own local CLI script or personal agent runner, include an explicit application `User-Agent` header (empty headers or raw scraper defaults such as `python-requests` are rejected with `403` at Gate 0).
 - **180s Circuit Breaker:** Enforces a strict 180-second execution ceiling to prevent infinite search loops during dynamic grounding.
 
 _(Note: Automated vulnerability scans or prompt injection payloads trigger immediate API key revocation without refund.)_
@@ -167,8 +169,8 @@ python run_simulator.py
 
 To keep infrastructure predictable as an independently engineered and operated system, the gateway enforces non-negotiable operational controls:
 
-- **Service Availability (Geographic Scope):** This middleware and associated commercial API licenses are offered exclusively for global engineering environments outside Japan and are **strictly not available for purchase or use within Japan** under commercial licensing terms.
-- **Strict Quota Cap:** The 800-request quota is an atomically enforced hard cap safeguarding against autonomous loop runaways. Once depleted, a new prepaid pack acquisition is required.
+- **Service Availability (Geographic Scope):** This developer workbench tool and associated individual access packs are offered exclusively for global engineering environments outside Japan and are **strictly not available for purchase or use within Japan**.
+- **Strict Quota Cap:** The 800-request quota is an atomically enforced hard cap safeguarding your personal workflow against autonomous loop runaways. Once depleted, a new prepaid pack acquisition is required.
 - **Zero-Support Policy:** Built by an independent systems engineer strictly for experienced developers who audit their own tools. I do not provide interactive debugging, manual onboarding, or post-revocation appeals.
 
 > 💬 **Action-Oriented Builders' Guild:** [Read the Charter & Join the Discussion here](https://github.com/individual-app-developers-cmck/continuum-engine/discussions/1)
