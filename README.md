@@ -1,11 +1,12 @@
 # Continuum Engine
 
+[![GitHub Repository](https://badgen.net/badge/GitHub/continuum-engine/181717)](https://github.com/individual-app-developers-cmck/continuum-engine)
 [![npm version](https://badgen.net/badge/npm/v1.0.7/CB3837)](https://www.npmjs.com/package/continuum-engine-client)
 [![PyPI version](https://badgen.net/badge/pypi/v1.0.7/3775A9)](https://pypi.org/project/continuum-engine-client/)
 [![VS Code Marketplace](https://badgen.net/badge/VS%20Code/v1.0.4/007ACC)](https://marketplace.visualstudio.com/items?itemName=individual-app-developers-cmck.continuum-engine)
 [![Open VSX](https://badgen.net/badge/Open%20VSX/v1.0.4/A60EE5)](https://open-vsx.org/extension/individual-app-developers-cmck/continuum-engine)
-[![Client License: MIT](https://badgen.net/badge/Client%20License/MIT/238636)](./LICENSE)
-[![A2A Protocol](https://badgen.net/badge/A2A/v1.0.4/111827)](./.well-known/agent-card.json)
+[![Client License: MIT](https://badgen.net/badge/Client%20License/MIT/238636)](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/LICENSE)
+[![A2A Protocol](https://badgen.net/badge/A2A/v1.0.4/111827)](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/.well-known/agent-card.json)
 
 **70% of shipping production code isn't typing—it's researching and verifying live specs. Continuum Engine puts a grounded, real-time AI search & FinOps kernel directly inside your IDE and terminal.**
 
@@ -22,6 +23,8 @@ Most senior engineers stopped opening browsers for search—only to end up trapp
 ### 🎥 Live Production Telemetry (Real-Time Grounding & FinOps Breakdown)
 
 https://github.com/user-attachments/assets/b7e9aa6e-1ba1-4ed7-b4eb-2e3cd4da7358
+
+> 🔗 **Viewing on MCP Registry, npm, PyPI, or IDE Marketplace?** Visit the **[Official GitHub Repository](https://github.com/individual-app-developers-cmck/continuum-engine)** to watch the inline 27s terminal telemetry video, audit the open-source client kernels, and run the offline simulator.
 
 Engineers trust live terminal logs, not marketing copy. When you route queries through Continuum Engine, the client kernel dismantles the black box of real-time search grounding.
 
@@ -65,7 +68,7 @@ _Protected by Stripe Checkout & Zero-Trust Origin Verification_
 
 Provisioning and integration take three steps:
 
-1. **Checkout & Provisioning**: Complete the $60 transaction above (or open [`activate.html`](./activate.html) locally from a cloned repository). Immediately after checkout, you are redirected to a private post-checkout provisioning console where your dedicated endpoint, auth header, and private API key are issued.
+1. **Checkout & Provisioning**: Complete the $60 transaction above (or open [`activate.html`](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/activate.html) locally from a cloned repository). Immediately after checkout, you are redirected to a private post-checkout provisioning console where your dedicated endpoint, auth header, and private API key are issued.
 
 2. **Install the Client Kernel or IDE Extension**:
 
@@ -174,3 +177,5 @@ To keep infrastructure predictable as an independently engineered and operated s
 - **Zero-Support Policy:** Built by an independent systems engineer strictly for experienced developers who audit their own tools. I do not provide interactive debugging, manual onboarding, or post-revocation appeals.
 
 > 💬 **Action-Oriented Builders' Guild:** [Read the Charter & Join the Discussion here](https://github.com/individual-app-developers-cmck/continuum-engine/discussions/1)
+
+<!-- mcp-name: io.github.individual-app-developers-cmck/continuum-engine -->
