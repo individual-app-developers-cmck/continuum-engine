@@ -1,20 +1,20 @@
 # Continuum Engine
 
 [![GitHub Repository](https://badgen.net/badge/GitHub/continuum-engine/181717)](https://github.com/individual-app-developers-cmck/continuum-engine)
-[![npm version](https://badgen.net/badge/npm/v1.0.7/CB3837)](https://www.npmjs.com/package/continuum-engine-client)
-[![PyPI version](https://badgen.net/badge/pypi/v1.0.7/3775A9)](https://pypi.org/project/continuum-engine-client/)
-[![VS Code Marketplace](https://badgen.net/badge/VS%20Code/v1.0.4/007ACC)](https://marketplace.visualstudio.com/items?itemName=individual-app-developers-cmck.continuum-engine)
-[![Open VSX](https://badgen.net/badge/Open%20VSX/v1.0.4/A60EE5)](https://open-vsx.org/extension/individual-app-developers-cmck/continuum-engine)
+[![npm version](https://badgen.net/badge/npm/v1.0.8/CB3837)](https://www.npmjs.com/package/continuum-engine-client)
+[![PyPI version](https://badgen.net/badge/pypi/v1.0.8/3775A9)](https://pypi.org/project/continuum-engine-client/)
+[![VS Code Marketplace](https://badgen.net/badge/VS%20Code/v1.0.5/007ACC)](https://marketplace.visualstudio.com/items?itemName=individual-app-developers-cmck.continuum-engine)
+[![Open VSX](https://badgen.net/badge/Open%20VSX/v1.0.5/A60EE5)](https://open-vsx.org/extension/individual-app-developers-cmck/continuum-engine)
 [![Client License: MIT](https://badgen.net/badge/Client%20License/MIT/238636)](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/LICENSE)
-[![A2A Protocol](https://badgen.net/badge/A2A/v1.0.4/111827)](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/.well-known/agent-card.json)
+[![A2A Protocol](https://badgen.net/badge/A2A/v1.0.5/111827)](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/.well-known/agent-card.json)
 
 **70% of shipping production code isn't typing—it's researching and verifying live specs. Continuum Engine puts a grounded, real-time AI search & FinOps kernel directly inside your IDE and terminal.**
 
-Most senior engineers stopped opening browsers for search—only to end up trapped inside sealed IDE context windows where coding agents guess from frozen memories, while unmanaged dynamic search silently burns unpredictable tokens behind the scenes.
+Most senior engineers stopped opening browsers for search—only to end up trapped inside sealed IDE context windows where coding agents guess from frozen memories, while unmanaged dynamic search silently burns unpredictable tokens behind the scenes. Even tools that claim "web search" routinely skip live retrieval to save vendor compute and hide their token logs—whereas Continuum Engine proves every live lookup directly in your terminal with clickable primary-source URLs and raw `T_grounding` telemetry.
 
 **Continuum Engine** pairs an open-source client routing kernel (zero-dependency Node.js & lightweight Python SDK) with a hardened edge grounding gateway built strictly for experienced developers working in VS Code, Cursor, Open VSX-compatible IDEs, and terminal-driven workflows.
 
-> **Intended Scope — Personal Workbench Cartridge (Not Backend Plumbing for Apps You Sell):** Do **not** embed Continuum Engine into the backend of commercial apps or SaaS products you sell to third-party end users—call Big Tech's official pay-as-you-go APIs directly for customer traffic. This is **your personal developer workbench tool**: a drop-in, fixed-cost FinOps cartridge you plug into your own IDE, terminal, and local frameworks to verify live primary specs and physically control your own development costs.
+> **Intended Scope — Single-Seat Commercial Workbench Cartridge (Not Backend Plumbing for Apps You Sell):** Do **not** embed Continuum Engine into the backend of commercial apps or SaaS products you sell to third-party end users—call Big Tech's official pay-as-you-go APIs directly for customer traffic. This is **a single-seat commercial developer workbench tool**: a drop-in, fixed-cost FinOps cartridge you plug into your own IDE, terminal, and local frameworks to verify live primary specs and physically control your own development costs.
 
 ![Continuum Engine Architecture](https://raw.githubusercontent.com/individual-app-developers-cmck/continuum-engine/main/architecture.jpg)
 
