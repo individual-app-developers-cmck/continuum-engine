@@ -2,7 +2,7 @@
   "protocolVersion": "0.3.0",
   "name": "Continuum Engine",
   "description": "Grounded real-time AI search, FinOps routing, and Client-Side Zero-Trust MCP middleware for senior engineering workflows. Isolates live primary-source grounding, retains zero conversation logs on backend servers, exposes dynamic token compute telemetry, and prevents runaway AI billing under a prepaid $60 one-time commercial license (800-request hard cap, zero subscriptions, no free tier or unauthenticated execution). Operates under a strict Zero-Support Policy for global engineering environments only (not available for purchase or use within Japan). Commercial license acquisition, onboarding terms, and official client distribution are exclusively documented on GitHub.",
-  "version": "1.0.4",
+  "version": "1.0.8",
   "url": "https://github.com/individual-app-developers-cmck/continuum-engine",
   "documentationUrl": "https://github.com/individual-app-developers-cmck/continuum-engine#readme",
   "provider": {
