@@ -16,7 +16,7 @@ Most senior engineers stopped opening browsers for search—only to end up trapp
 
 > **Intended Scope — Single-Seat Commercial Workbench Cartridge (Not Backend Plumbing for Apps You Sell):** Do **not** embed Continuum Engine into the backend of commercial apps or SaaS products you sell to third-party end users—call Big Tech's official pay-as-you-go APIs directly for customer traffic. This is **a single-seat commercial developer workbench tool**: a drop-in, fixed-cost FinOps cartridge you plug into your own IDE, terminal, and local frameworks to verify live primary specs and physically control your own development costs.
 
-![Continuum Engine Architecture](https://raw.githubusercontent.com/individual-app-developers-cmck/continuum-engine/main/architecture.png)
+![Continuum Engine Architecture](https://raw.githubusercontent.com/individual-app-developers-cmck/continuum-engine/main/architecture.jpg)
 
 ## 1. Live FinOps Telemetry & Zero-Trust MCP Verification
 
