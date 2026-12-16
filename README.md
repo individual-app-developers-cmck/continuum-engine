@@ -8,13 +8,26 @@
 [![Client License: MIT](https://badgen.net/badge/Client%20License/MIT/238636)](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/LICENSE)
 [![A2A Protocol](https://badgen.net/badge/A2A/v1.0.5/111827)](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/.well-known/agent-card.json)
 
-**70% of shipping production code isn't typing—it's researching and verifying live specs. Continuum Engine puts a grounded, real-time AI search & FinOps kernel directly inside your IDE and terminal.**
+**70% of shipping production code isn't typing—it's researching and verifying live specs. Continuum Engine pairs with your daily AI coding agent as a final-stage verification & FinOps gate directly inside your IDE and terminal.**
 
-Most senior engineers stopped opening browsers for search—only to end up trapped inside sealed IDE context windows where coding agents guess from frozen memories, while unmanaged dynamic search silently burns unpredictable tokens behind the scenes. Even tools that claim "web search" routinely skip live retrieval to save vendor compute and hide their token logs—whereas Continuum Engine proves every live lookup directly in your terminal with clickable primary-source URLs and raw `T_grounding` telemetry.
+Most senior engineers stopped opening browsers for search—only to end up inside sealed IDE context windows where coding agents answer from static training memory (`T_grounding = 0`), or where unmanaged dynamic search burns unpredictable tokens behind the scenes. Because a memory-only reply and a live-verified reply can show the exact same visible token count on screen, Continuum Engine proves every live lookup directly in your terminal with clickable primary-source URLs and raw `T_grounding` telemetry.
 
-**Continuum Engine** pairs an open-source client routing kernel (zero-dependency Node.js & lightweight Python SDK) with a hardened edge grounding gateway built strictly for experienced developers working in VS Code, Cursor, Open VSX-compatible IDEs, and terminal-driven workflows.
+**Continuum Engine** combines an open-source client routing kernel (zero-dependency Node.js & lightweight Python SDK) with a hardened stateless edge grounding gateway built for experienced developers working in VS Code, Cursor, Open VSX-compatible IDEs, and terminal-driven workflows.
 
-> **Intended Scope — Single-Seat Commercial Workbench Cartridge (Not Backend Plumbing for Apps You Sell):** Do **not** embed Continuum Engine into the backend of commercial apps or SaaS products you sell to third-party end users—call Big Tech's official pay-as-you-go APIs directly for customer traffic. This is **a single-seat commercial developer workbench tool**: a drop-in, fixed-cost FinOps cartridge you plug into your own IDE, terminal, and local frameworks to verify live primary specs and physically control your own development costs.
+> **Intended Scope — Single-Seat Commercial Workbench Cartridge (Not Backend Plumbing for Apps You Sell):** Do **not** embed Continuum Engine into the backend of commercial apps or SaaS products you sell to third-party end users—call commercial cloud pay-as-you-go APIs directly for customer traffic. This is **a single-seat commercial developer workbench tool** (**$60 USD one-time prepaid license, 800-request hard cap, zero free tier**): keep your existing low-cost AI coding agent for the **first ~90% of daily drafting**, and route the **final ~10% production framework checks** through Continuum Engine to verify live primary specs and cap verification spend.
+
+### Why Split Daily Drafting (90%) from Final-Stage Live Verification (10%)
+
+*Illustrative per-click figures below reflect typical commercial AI inference and live web-search API unit rates (USD), vendor names omitted. Labor figures contrast an illustrative statutory floor (`$7.00/hr`) against loaded B2B engineering rates (`$50–$120/hr` + `10%` tax); actual API pricing, hourly rates, and tax treatment vary by contract and region.*
+
+| Audit Dimension | Existing Daily AI Agent (First ~90%) | Continuum Engine (Final ~10% Gate) | Engineering & Budget Takeaway |
+| :--- | :--- | :--- | :--- |
+| **Visible UI Footprint** | `142` in + `320` out = `462` tokens | `142` in + `320` out = `462` tokens | Same visible text footprint on screen |
+| **Live Read (`T_grounding`)** | `0` tokens (memory-only inference) | `~4,850` tokens (live primary docs) | Terminal receipt confirms live retrieval ran |
+| **Metered Compute** | `462` tokens / click | `5,312` gross (`1,200` purged `> 300` chars) | `11.5x` compute behind final-stage verification |
+| **Typical AI API Unit Cost** | `~$0.00090 / click` (`~$0.72` / 800) | `$0.01551 – $0.03831 / click` | `17.2x – 42.6x` underlying per-click API cost gap |
+| **Tooling Spend Ceiling** | Monthly seat or open API meter | **`$60.00` one-time** (`800`-click hard cap) | `$0.075/click` ceiling; caps autonomous loop spend |
+| **1 Avoided Rework (~3 hrs)** | `$165 – $396` B2B rework (`$23.10` floor) | **`+$105 – $336` net R&D saved** (1st catch) | Offsets cartridge cost when catching stale specs |
 
 ![Continuum Engine Architecture](https://raw.githubusercontent.com/individual-app-developers-cmck/continuum-engine/main/architecture.jpg)
 
@@ -22,7 +35,7 @@ Most senior engineers stopped opening browsers for search—only to end up trapp
 
 ### 🎥 Live Production Telemetry (Real-Time Grounding & FinOps Breakdown)
 
-https://github.com/user-attachments/assets/b7e9aa6e-1ba1-4ed7-b4eb-2e3cd4da7358
+[https://github.com/user-attachments/assets/b7e9aa6e-1ba1-4ed7-b4eb-2e3cd4da7358](https://github.com/user-attachments/assets/b7e9aa6e-1ba1-4ed7-b4eb-2e3cd4da7358)
 
 > 🔗 **Viewing on MCP Registry, npm, PyPI, or IDE Marketplace?** Visit the **[Official GitHub Repository](https://github.com/individual-app-developers-cmck/continuum-engine)** to watch the inline 27s terminal telemetry video, audit the open-source client kernels, and run the offline simulator.
 
@@ -41,7 +54,7 @@ It explicitly exposes the compute breakdown behind every verified response, conf
      https://[Authorized-Enterprise-Domain]/...
 --------------------------------------------------
 🛡️ [ZERO-TRUST MCP SYNC] Saved directly to your Google Drive (updated: <YOUR_PRIVATE_FILE_ID>)
-   👉 [https://drive.google.com/file/d/](https://drive.google.com/file/d/)<YOUR_PRIVATE_FILE_ID>/view?usp=drivesdk
+   👉 https://drive.google.com/file/d/<YOUR_PRIVATE_FILE_ID>/view?usp=drivesdk
 --------------------------------------------------
 🔍 [FINOPS TELEMETRY BREAKDOWN]
   ├─ T_input (Optimized Prompt)     : 210 tokens
@@ -58,8 +71,8 @@ It explicitly exposes the compute breakdown behind every verified response, conf
 
 ## 2. Acquire & Integrate (From Checkout to Workflow in 3 Minutes)
 
-- **$60 One-Time Prepaid Cartridge**: A self-contained, drop-in workbench component with a mathematically enforced **800-request hard cap** (Gemini & Vertex AI Search Grounding compute included)—predictable fixed-cost tooling built to control your personal development spend with zero billing surprises.
-- **No Subscriptions, No Runaway Billing**: Physically isolates your local workflow and personal agent loops from unbounded cloud meter exposure. Zero card retention, zero free tier, zero unauthenticated execution.
+- **$60 One-Time Prepaid Cartridge**: A self-contained, drop-in workbench component with a mathematically enforced **800-request hard cap** (live primary-source search grounding & synthesis compute included)—predictable fixed-cost tooling built to control your personal development spend.
+- **No Subscriptions, No Runaway Billing**: Isolates your local workflow and personal agent loops from unbounded cloud meter exposure. Zero card retention on Continuum servers, zero free tier, zero unauthenticated execution.
 - **Cross-Platform Parity**: Native client kernels for **Node.js (npm — 0 external dependencies)**, **Python (PyPI — `requests` only)**, and IDE extensions for **VS Code** & **Cursor / Open VSX**, with shared `127.0.0.1` MCP token cache interoperability.
 
 _Protected by Stripe Checkout & Zero-Trust Origin Verification_
@@ -68,7 +81,7 @@ _Protected by Stripe Checkout & Zero-Trust Origin Verification_
 
 Provisioning and integration take three steps:
 
-1. **Checkout & Provisioning**: Complete the $60 transaction above (or open [`activate.html`](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/activate.html) locally from a cloned repository). Immediately after checkout, you are redirected to a private post-checkout provisioning console where your dedicated endpoint, auth header, and private API key are issued.
+1. **Checkout & Provisioning**: Complete the **$60 Stripe Checkout** button above (or open the rendered [Production Activation Page](https://individual-app-developers-cmck.github.io/continuum-engine/activate.html), also available locally as `activate.html` in a cloned repository). Immediately after checkout, you are redirected to a private post-checkout provisioning console where your dedicated endpoint, auth header, and private API key are issued.
 
 2. **Install the Client Kernel or IDE Extension**:
 
@@ -130,9 +143,9 @@ Provisioning and integration take three steps:
 
 This repository distributes the MIT-licensed open-source client kernels (`client-kernel.js` + `mcp-drive.js` for Node.js, `client_kernel.py` + `mcp_drive.py` for Python). These lightweight kernels connect to the **Continuum Engine Core API** (closed-core IP), engineered to enforce live primary-source grounding, atomic request quotas, and strict data boundaries.
 
-### A. Data Sovereignty & Firestore Boundary (Three Memory Architectures)
+### A. Data Sovereignty & Stateless Ledger Boundary (Three Memory Architectures)
 
-Single-turn queries transit the stateless edge gateway solely to execute live Vertex AI Search Grounding and Gemini Flash inference. **Prompt contents, search results, and AI responses are never written to Firestore.** Server-side Firestore state is strictly limited to atomic quota accounting (remaining request counter and Stripe transaction mapping to prevent double-billing).
+Single-turn queries transit the stateless edge gateway solely to execute live primary-source search grounding and synthesis inference. **Prompt contents, search results, and AI responses are never written to any vendor database.** Server-side state is strictly limited to an ID-only atomic quota ledger (remaining request counter and Stripe transaction mapping to prevent double-billing).
 
 Choose the local or BYOD memory mode that fits your security posture:
 
@@ -142,7 +155,7 @@ Choose the local or BYOD memory mode that fits your security posture:
 
 ### B. Automated Perimeter Defenses (Gate 0 & 0.5)
 
-- **Zero-Tolerance Exploit Defense:** Gate 0 intercepts malformed payloads, oversized requests (`> 32 KB`), prompt injections, and protocol probing before they consume downstream DB or LLM compute.
+- **Zero-Tolerance Exploit Defense:** Gate 0 intercepts malformed payloads, oversized requests (`> 32 KB`), prompt injections, and protocol probing before they consume downstream quota or inference compute.
 - **Explicit `User-Agent` Enforcement:** Official SDKs set compliant headers automatically. If calling directly from your own local CLI script or personal agent runner, include an explicit application `User-Agent` header (empty headers or raw scraper defaults such as `python-requests` are rejected with `403` at Gate 0).
 - **180s Circuit Breaker:** Enforces a strict 180-second execution ceiling to prevent infinite search loops during dynamic grounding.
 
@@ -176,6 +189,6 @@ To keep infrastructure predictable as an independently engineered and operated s
 - **Strict Quota Cap:** The 800-request quota is an atomically enforced hard cap safeguarding your personal workflow against autonomous loop runaways. Once depleted, a new prepaid pack acquisition is required.
 - **Zero-Support Policy:** Built by an independent systems engineer strictly for experienced developers who audit their own tools. I do not provide interactive debugging, manual onboarding, or post-revocation appeals.
 
-> 💬 **Action-Oriented Builders' Guild:** [Read the Charter & Join the Discussion here](https://github.com/individual-app-developers-cmck/continuum-engine/discussions/1)
+> 💬 **Senior Developers' Guild:** [Read the Charter & Join the Discussion here](https://github.com/individual-app-developers-cmck/continuum-engine/discussions/1)
 
 <!-- mcp-name: io.github.individual-app-developers-cmck/continuum-engine -->
