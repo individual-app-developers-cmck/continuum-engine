@@ -1,12 +1,12 @@
 # Continuum Engine
 
 [![GitHub Repository](https://badgen.net/badge/GitHub/continuum-engine/181717)](https://github.com/individual-app-developers-cmck/continuum-engine)
-[![npm version](https://badgen.net/badge/npm/v1.0.8/CB3837)](https://www.npmjs.com/package/continuum-engine-client)
-[![PyPI version](https://badgen.net/badge/pypi/v1.0.8/3775A9)](https://pypi.org/project/continuum-engine-client/)
-[![VS Code Marketplace](https://badgen.net/badge/VS%20Code/v1.0.5/007ACC)](https://marketplace.visualstudio.com/items?itemName=individual-app-developers-cmck.continuum-engine)
-[![Open VSX](https://badgen.net/badge/Open%20VSX/v1.0.5/A60EE5)](https://open-vsx.org/extension/individual-app-developers-cmck/continuum-engine)
+[![npm version](https://badgen.net/badge/npm/v1.0.9/CB3837)](https://www.npmjs.com/package/continuum-engine-client)
+[![PyPI version](https://badgen.net/badge/pypi/v1.0.9/3775A9)](https://pypi.org/project/continuum-engine-client/)
+[![VS Code Marketplace](https://badgen.net/badge/VS%20Code/v1.0.6/007ACC)](https://marketplace.visualstudio.com/items?itemName=individual-app-developers-cmck.continuum-engine)
+[![Open VSX](https://badgen.net/badge/Open%20VSX/v1.0.6/A60EE5)](https://open-vsx.org/extension/individual-app-developers-cmck/continuum-engine)
 [![Client License: MIT](https://badgen.net/badge/Client%20License/MIT/238636)](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/LICENSE)
-[![A2A Protocol](https://badgen.net/badge/A2A/v1.0.5/111827)](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/.well-known/agent-card.json)
+[![A2A Protocol](https://badgen.net/badge/A2A/v1.0.6/111827)](https://github.com/individual-app-developers-cmck/continuum-engine/blob/main/.well-known/agent-card.json)
 
 **70% of shipping production code isn't typing—it's researching and verifying live specs. Continuum Engine pairs with your daily AI coding agent as a final-stage verification & FinOps gate directly inside your IDE and terminal.**
 
@@ -35,7 +35,7 @@ Most senior engineers stopped opening browsers for search—only to end up insid
 
 ### 🎥 Live Production Telemetry (Real-Time Grounding & FinOps Breakdown)
 
-[https://github.com/user-attachments/assets/b7e9aa6e-1ba1-4ed7-b4eb-2e3cd4da7358](https://github.com/user-attachments/assets/b7e9aa6e-1ba1-4ed7-b4eb-2e3cd4da7358)
+https://github.com/user-attachments/assets/b7e9aa6e-1ba1-4ed7-b4eb-2e3cd4da7358
 
 > 🔗 **Viewing on MCP Registry, npm, PyPI, or IDE Marketplace?** Visit the **[Official GitHub Repository](https://github.com/individual-app-developers-cmck/continuum-engine)** to watch the inline 27s terminal telemetry video, audit the open-source client kernels, and run the offline simulator.
 
@@ -54,7 +54,7 @@ It explicitly exposes the compute breakdown behind every verified response, conf
      https://[Authorized-Enterprise-Domain]/...
 --------------------------------------------------
 🛡️ [ZERO-TRUST MCP SYNC] Saved directly to your Google Drive (updated: <YOUR_PRIVATE_FILE_ID>)
-   👉 https://drive.google.com/file/d/<YOUR_PRIVATE_FILE_ID>/view?usp=drivesdk
+   👉 [https://drive.google.com/file/d/](https://drive.google.com/file/d/)<YOUR_PRIVATE_FILE_ID>/view?usp=drivesdk
 --------------------------------------------------
 🔍 [FINOPS TELEMETRY BREAKDOWN]
   ├─ T_input (Optimized Prompt)     : 210 tokens
